@@ -1,0 +1,57 @@
+2025-11-27 21:50:50.351 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/TS_Login_DataDriven
+2025-11-27 21:50:50.465 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Subhan Maulana
+2025-11-27 21:50:50.467 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = login
+2025-11-27 21:50:50.468 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = Subhan - Subhan
+2025-11-27 21:50:50.468 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2025-11-27 21:50:50.469 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 192.168.100.11
+2025-11-27 21:50:50.470 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 10.3.2.0
+2025-11-27 21:50:51.297 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-27 21:50:51.297 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/TC_Login
+2025-11-27 21:50:51.393 INFO  c.k.katalon.core.main.TestCaseExecutor   - (Default) username = 
+2025-11-27 21:50:51.395 INFO  c.k.katalon.core.main.TestCaseExecutor   - (Default) password = 
+2025-11-27 21:50:51.993 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/TC_Login FAILED.
+Reason:
+org.codehaus.groovy.control.MultipleCompilationErrorsException: startup failed:
+file:/C:/Users/Subhan/Katalon%20Studio/login/Scripts/TC_Login/Script1764254364284.groovy: 2: unable to resolve class com.kofax.kta.workflow.runtime.ws.client.model.WorkflowVariable
+ @ line 2, column 1.
+   import com.kofax.kta.workflow.runtime.ws.client.model.WorkflowVariable as varTypes
+   ^
+
+file:/C:/Users/Subhan/Katalon%20Studio/login/Scripts/TC_Login/Script1764254364284.groovy: 3: unable to resolve class com.katalon.entity.projectdata
+ @ line 3, column 1.
+   import com.katalon.entity.projectdata as projectData
+   ^
+
+file:/C:/Users/Subhan/Katalon%20Studio/login/Scripts/TC_Login/Script1764254364284.groovy: 4: unable to resolve class com.katalon.entity.global.GlobalVariable
+ @ line 4, column 1.
+   import com.katalon.entity.global.GlobalVariable as GlobalVariable
+   ^
+
+file:/C:/Users/Subhan/Katalon%20Studio/login/Scripts/TC_Login/Script1764254364284.groovy: 1: unable to resolve class com.kofax.kta.workflow.runtime.ws.client.model.WorkflowVariable
+ @ line 1, column 1.
+   import static com.kofax.kta.workflow.runtime.ws.client.model.WorkflowVariable.DataType as dataTypes
+   ^
+
+4 errors
+
+	at com.kms.katalon.core.main.ScriptEngine.getScript(ScriptEngine.java:199)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:486)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:456)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:145)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:104)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at TempTestSuite1764255045664.run(TempTestSuite1764255045664.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+
+2025-11-27 21:50:52.009 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/TC_Login
+2025-11-27 21:50:52.126 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2025-11-27 21:50:52.126 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/TS_Login_DataDriven
+2025-11-27 21:50:52.126 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================

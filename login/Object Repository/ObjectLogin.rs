@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>ObjectLogin</name>
+   <tag></tag>
+   <elementGuidId>4c2faa48-12d3-4134-9b03-3fbf8912bc83</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@input_Password = 'password' and @button_Login = 'login-button' and @data-test = 'error']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>input_Username</name>
+      <type>Main</type>
+      <value>user-name</value>
+      <webElementGuid>29de3913-ba7b-47e9-8a3b-e2dbb1a91c9f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>input_Password</name>
+      <type>Main</type>
+      <value>password</value>
+      <webElementGuid>bf5152d6-8315-4b0b-b532-69a744bc8e78</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>button_Login</name>
+      <type>Main</type>
+      <value>login-button</value>
+      <webElementGuid>b7f4f621-e392-486a-a792-4e86f78a3edf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-test</name>
+      <type>Main</type>
+      <value>error</value>
+      <webElementGuid>cc2beff8-00c2-4d83-985f-dcf28260bf13</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

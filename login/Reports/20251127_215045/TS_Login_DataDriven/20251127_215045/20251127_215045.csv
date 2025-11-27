@@ -1,0 +1,5 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+TS_Login_DataDriven,,,,27-11-2025 21:50:50,27-11-2025 21:50:52,1.697s,ERROR
+,,,,,,,
+Test Cases/TC_Login,,,,27-11-2025 21:50:51,27-11-2025 21:50:52,0.713s,ERROR
+"DATA BINDING - {""(Default) usern..."":"""",""(Default) passw..."":""""}",,,,,,,

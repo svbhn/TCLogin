@@ -1,0 +1,6 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+TS_Login_DataDriven,,,,27-11-2025 21:58:32,27-11-2025 21:58:35,3.624s,FAILED
+,,,,,,,
+Test Cases/TC_Login,,,,27-11-2025 21:58:33,27-11-2025 21:58:35,2.729s,FAILED
+"DATA BINDING - {""(Default) usern..."":"""",""(Default) passw..."":""""}",,,,,,,
+"openBrowser("""")",,,,27-11-2025 21:58:33,27-11-2025 21:58:35,2.117s,FAILED
